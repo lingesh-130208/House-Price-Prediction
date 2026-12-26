@@ -129,7 +129,7 @@ These are the measured results of the Linear Regression baseline, not a guarante
 
 The dataset represents historical California neighbourhood-level census statistics. It is not a dataset of current individual property listings. The model is an educational baseline, not a professional appraisal or a basis for a financial decision.
 
-See [docs/MODEL_CARD.md](docs/MODEL_CARD.md) for the model card.
+See [docs/MODEL_CARD.md](docs/MODEL_CARD.md) for the model card and [docs/PROJECT_REPORT.md](docs/PROJECT_REPORT.md) for the complete project report.
 
 ## Internship / portfolio links
 
