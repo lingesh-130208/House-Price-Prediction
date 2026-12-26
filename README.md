@@ -113,7 +113,19 @@ The app uses no paid API or external secret. Its first startup downloads the pub
 
 The baseline is a scikit-learn Pipeline containing median imputation followed by Linear Regression. A fixed random seed is used for the train/test split. The model is evaluated on held-out data; training-set scores are not presented as test performance.
 
-The target is measured in **hundreds of thousands of US dollars**. The app converts predictions and error metrics to USD for display. Actual metric values are generated during training and published in the GitHub Actions artifact; no performance figures are fabricated in this README.
+The target is measured in **hundreds of thousands of US dollars**. The app converts predictions and error metrics to USD for display.
+
+### Verified baseline result
+
+The real-data GitHub Actions run on 26 December 2026 trained on all 20,640 California Housing rows and evaluated on a held-out 20% test split (4,128 rows). The measured baseline was:
+
+| Metric | Held-out result |
+|---|---:|
+| Mean Absolute Error (MAE) | ≈ $53,320 |
+| Root Mean Squared Error (RMSE) | ≈ $74,560 |
+| R² | 0.5758 |
+
+These are the measured results of the Linear Regression baseline, not a guarantee of accuracy for an individual property. The [successful validation run](https://github.com/lingesh-130208/House-Price-Prediction/actions/runs/51919643751) also generated the downloadable model, metrics JSON and EDA plots.
 
 The dataset represents historical California neighbourhood-level census statistics. It is not a dataset of current individual property listings. The model is an educational baseline, not a professional appraisal or a basis for a financial decision.
 
