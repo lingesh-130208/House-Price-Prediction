@@ -37,8 +37,7 @@ jobs:
           python - <<'PY'
           from streamlit.testing.v1 import AppTest
           app = AppTest.from_file("app.py").run(timeout=180)
-          if app.exception:
-              raise app.exception[0].value
+          assert not app.exception, app.exception[0].value
           print("Streamlit app loaded without an exception.")
           PY
       - name: Upload trained model, metrics and EDA plots
