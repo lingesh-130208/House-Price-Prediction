@@ -38,7 +38,12 @@ jobs:
           from streamlit.testing.v1 import AppTest
           app = AppTest.from_file("app.py").run(timeout=180)
           assert not app.exception, app.exception[0].value
-          print("Streamlit app loaded without an exception.")
+          assert len(app.form_submit_button) == 1
+          app.form_submit_button[0].click().run(timeout=180)
+          assert not app.exception, app.exception[0].value
+          assert app.success, "Prediction submission did not produce a success message."
+          assert app.download_button, "Prediction CSV download is missing."
+          print("Streamlit app loaded and generated a prediction successfully.")
           PY
       - name: Upload trained model, metrics and EDA plots
         uses: actions/upload-artifact@v4
