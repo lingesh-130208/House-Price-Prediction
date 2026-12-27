@@ -81,7 +81,7 @@ These values are from a held-out test split, not training data. They describe th
 
 The GitHub Actions workflow compiles the Python source, runs the unit tests, trains on the real dataset, generates EDA plots, smoke-tests the Streamlit interface and exercises a prediction submission. It then uploads the fitted model, metrics JSON and EDA plots as a workflow artifact.
 
-The verified validation run completed 10 unit tests successfully and passed real-dataset training, EDA generation, application startup and artifact upload. The latest workflow run should be checked before submitting the final project.
+The latest verified GitHub Actions run (#19, 26 December 2026) completed all ten unit tests successfully, trained on the real dataset, generated EDA outputs, launched the Streamlit app, submitted a prediction through the app test, confirmed the prediction CSV download control, and uploaded the model, metrics and EDA plots.
 
 ## 10. Running the project
 
