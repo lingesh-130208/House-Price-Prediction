@@ -69,13 +69,13 @@ These values are from a held-out test split, not training data. They describe th
 
 ## 8. Application features
 
-- Interactive inputs for all eight model features.
-- Prediction displayed in US dollars.
-- Dataset summary statistics and feature correlation chart.
-- CSV download for the dataset.
-- CSV download for an individual prediction.
-- Model evaluation details displayed in the app.
-- Clear limitations notice.
+- Responsive glass-style dashboard with Overview, Price Estimator, Explore Dataset, Model Insights and About sections.
+- Interactive sliders for all eight model features, with dataset-aware input guidance.
+- Prediction result displayed in US dollars with CSV export.
+- Filterable dataset explorer with income, house-age and target-value filters.
+- Feature distribution charts, feature-target scatter plot and geographic map view.
+- Dataset and filtered-record CSV exports.
+- Held-out model metrics, pipeline explanation and clear limitations notice.
 
 ## 9. Testing and quality checks
 
