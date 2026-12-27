@@ -13,8 +13,11 @@ An end-to-end machine learning project that estimates California neighbourhood m
 - Trains a reproducible Linear Regression model with median imputation.
 - Evaluates with MAE, MSE, RMSE and R² on a held-out test set.
 - Saves the trained model and metrics using Joblib and JSON.
-- Provides an interactive Streamlit interface for house-value estimates.
-- Allows CSV downloads of the dataset and individual predictions.
+- Provides a polished, glass-style Streamlit dashboard with responsive layout and subtle motion.
+- Includes dedicated Overview, Price Estimator, Explore Dataset, Model Insights and About sections.
+- Offers eight interactive feature sliders, prediction summaries and CSV downloads.
+- Supports dataset filtering, feature distributions, correlation analysis and a geographic map view.
+- Allows CSV downloads of filtered records and individual predictions.
 - Runs unit tests, real-dataset training, EDA generation and an app smoke test in GitHub Actions.
 - Publishes generated model, metrics and EDA plots as workflow artifacts.
 
