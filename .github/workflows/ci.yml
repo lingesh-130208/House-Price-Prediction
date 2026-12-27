@@ -49,7 +49,10 @@ jobs:
           assert not app.exception, app.exception[0].value
           assert app.success, "Prediction submission did not produce a success message."
           assert app.download_button, "Prediction CSV download is missing."
-          print("Streamlit app loaded and generated a prediction successfully.")
+          for page in ["Overview", "Explore dataset", "Model insights", "About"]:
+              app.radio[0].set_value(page).run(timeout=180)
+              assert not app.exception, f"{page} page failed: {app.exception[0].value if app.exception else ''}"
+          print("All Streamlit pages loaded; estimator generated a prediction and CSV export.")
           PY
       - name: Upload trained model, metrics and EDA plots
         uses: actions/upload-artifact@v4
