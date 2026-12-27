@@ -42,6 +42,8 @@ jobs:
           from streamlit.testing.v1 import AppTest
           app = AppTest.from_file("app.py").run(timeout=180)
           assert not app.exception, app.exception[0].value
+          app.radio[0].set_value("Price estimator").run(timeout=180)
+          assert not app.exception, app.exception[0].value
           assert len(app.form_submit_button) == 1
           app.form_submit_button[0].click().run(timeout=180)
           assert not app.exception, app.exception[0].value
