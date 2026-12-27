@@ -137,7 +137,7 @@ See [docs/MODEL_CARD.md](docs/MODEL_CARD.md) for the model card and [docs/PROJEC
 ## Internship / portfolio links
 
 - **GitHub repository:** https://github.com/lingesh-130208/House-Price-Prediction
-- **Live app:** add the verified Streamlit URL after deployment.
+- **Live app:** https://amazon-review-sentiment-analysis-gkzmcf7zsxtavkgu7c7saa.streamlit.app/ (deployment URL supplied by the project owner; confirm the Streamlit app is connected to this repository).
 - **LinkedIn post:** add the post URL after publishing.
 
 ## License
