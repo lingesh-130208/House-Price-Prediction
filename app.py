@@ -226,6 +226,7 @@ elif page == "Price estimator":
         input_frame = pd.DataFrame([values], columns=FEATURE_COLUMNS)
         prediction = float(model.predict(input_frame)[0])
         predicted_usd = prediction * 100000
+        st.success("Your neighbourhood estimate is ready.")
         st.markdown(
             f'<div class="result-panel"><div class="eyebrow">MODEL ESTIMATE</div><div class="result-number">${predicted_usd:,.0f}</div><div style="color:#c0d7e7;margin-top:5px;">Estimated median neighbourhood house value</div><div class="tiny" style="margin-top:14px;">Prediction output: {prediction:.3f} × $100,000 · Linear Regression</div></div>',
             unsafe_allow_html=True,
