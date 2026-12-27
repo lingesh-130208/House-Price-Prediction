@@ -129,9 +129,12 @@ with st.sidebar:
         unsafe_allow_html=True,
     )
     st.markdown('<div class="eyebrow">Workspace</div>', unsafe_allow_html=True)
+    pages = ["Overview", "Price estimator", "Explore dataset", "Model insights", "About"]
+    jump_to = st.session_state.pop("page_jump", "Overview")
     page = st.radio(
         "Navigate",
-        ["Overview", "Price estimator", "Explore dataset", "Model insights", "About"],
+        pages,
+        index=pages.index(jump_to) if jump_to in pages else 0,
         label_visibility="collapsed",
     )
     st.divider()
@@ -271,7 +274,7 @@ elif page == "Explore dataset":
         st.scatter_chart(filtered.sample(min(2500, len(filtered)), random_state=42), x=feature, y="MedHouseVal", height=320) if not filtered.empty else st.caption("No records match the selected filters.")
     with tab_map:
         if not filtered.empty:
-            st.map(filtered.sample(min(1500, len(filtered)), random_state=42), latitude="Latitude", longitude="Longitude", size=12)
+            st.map(filtered.sample(min(1500, len(filtered)), random_state=42), latitude="Latitude", longitude="Longitude")
             st.caption("Sampled neighbourhood coordinates from the California Housing dataset.")
         else:
             st.caption("No locations match the selected filters.")
