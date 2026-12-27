@@ -116,7 +116,7 @@ with predict_tab:
         submitted = st.form_submit_button(
             "Estimate house value",
             type="primary",
-            use_container_width=True,
+            width="stretch",
         )
 
     if submitted:
@@ -147,7 +147,7 @@ with explore_tab:
     left, right = st.columns(2)
     left.metric("Rows", f"{len(data):,}")
     right.metric("Features", str(len(FEATURE_COLUMNS)))
-    st.dataframe(data.describe().T.round(3), use_container_width=True)
+    st.dataframe(data.describe().T.round(3), width="stretch")
     st.subheader("Feature correlation with target")
     correlations = data.corr(numeric_only=True)["MedHouseVal"].drop("MedHouseVal")
     st.bar_chart(correlations.sort_values())
