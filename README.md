@@ -125,7 +125,7 @@ The real-data GitHub Actions run on 26 December 2026 trained on all 20,640 Calif
 | Root Mean Squared Error (RMSE) | ≈ $74,560 |
 | R² | 0.5758 |
 
-These are the measured results of the Linear Regression baseline, not a guarantee of accuracy for an individual property. The [successful validation run](https://github.com/lingesh-130208/House-Price-Prediction/actions/runs/51919643751) also generated the downloadable model, metrics JSON and EDA plots.
+These are the measured results of the Linear Regression baseline, not a guarantee of accuracy for an individual property. The [latest successful validation run](https://github.com/lingesh-130208/House-Price-Prediction/actions/runs/51919807426) also generated the downloadable model, metrics JSON and EDA plots.
 
 The dataset represents historical California neighbourhood-level census statistics. It is not a dataset of current individual property listings. The model is an educational baseline, not a professional appraisal or a basis for a financial decision.
 
